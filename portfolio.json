@@ -1,0 +1,36 @@
+{
+  "name": "Lala-Aïcha",
+  "title": "Computer Science Student",
+  "bio": "Passionate about electronics, computer architecture, and building things that matter.",
+  "email": "your.email@example.com",
+  "github": "https://github.com/yourusername",
+  "linkedin": "https://linkedin.com/in/yourprofile",
+
+  "projects": [
+    {
+      "title": "Digital Logic Simulator",
+      "description": "A simulator for basic logic gates and circuits.",
+      "tech": ["Python", "PyQt5", "Logic Design"]
+    },
+    {
+      "title": "MARIE Assembler",
+      "description": "An assembler and interpreter for the MARIE architecture.",
+      "tech": ["Python", "Computer Architecture"]
+    }
+  ],
+
+  "skills": [
+    { "name": "Python",               "level": 85 },
+    { "name": "C / C++",              "level": 70 },
+    { "name": "Boolean Algebra",      "level": 80 },
+    { "name": "Digital Electronics",  "level": 75 }
+  ],
+
+  "education": [
+    {
+      "degree": "Bachelor's in Computer Science",
+      "school": "Your University",
+      "year": "2023 – Present"
+    }
+  ]
+}
